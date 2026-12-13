@@ -22,8 +22,9 @@ page: **the Burning Archivist**.
 - **Deckbuilding:** victory offers 1 of 3 cards (or skip to stay lean); elites and treasure
   grant **relics**; rest sites heal or upgrade a card; the Ash Merchant sells cards and relics,
   burns cards out of your deck, and patches you up. Unknown rooms hold events with real choices.
-- **25 cards** across starter/common/uncommon/rare, every one upgradeable; **10 enemy kinds**
-  with their own intent patterns; **8 relics**. Every run is **seeded** (`?seed=123` replays it).
+- **31 cards** across starter/common/uncommon/rare, every one upgradeable; **12 enemy kinds**
+  with their own intent patterns and named traits; **12 relics**; **6 events**; a **combo**
+  system (every 3rd card played in a turn draws a card); the Archivist **enrages** below half HP. Every run is **seeded** (`?seed=123` replays it).
 
 ## Round-2 revision
 
@@ -32,6 +33,15 @@ or map rows; a hook banner in combat (and a FINAL BOSS banner against the Archiv
 named relic chips in the HUD; hero HP bar in the arena; a run-summary strip on the reward
 screen; gentler balance (90 HP, +6 HP after each victory, Archivist at 115 HP) verified by
 automated autoplay across seeds with zero errors.
+
+## Round-3 revision
+
+Readable full card names with rarity frames (gold rare, teal uncommon); build and objective
+panels in combat (deck composition, named relics, combo counter, floors to the boss); enemy
+trait labels under every foe; labelled map rooms; +6 cards (Wildfire Atlas, Storm Quill,
+Glass Map, Ash Veil, Ember Rain, Second Wind), +2 foes (Lantern Moth, Hollow Librarian),
++4 relics (Quill Case, Sunstone, Iron Spine, Gold Leaf), +2 events; combo system and boss
+enrage. Verified by automated autoplay across 30 seeds with zero errors.
 
 ## Structure
 
