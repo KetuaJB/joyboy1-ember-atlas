@@ -22,8 +22,8 @@ page: **the Burning Archivist**.
 - **Deckbuilding:** victory offers 1 of 3 cards (or skip to stay lean); elites and treasure
   grant **relics**; rest sites heal or upgrade a card; the Ash Merchant sells cards and relics,
   burns cards out of your deck, and patches you up. Unknown rooms hold events with real choices.
-- **31 cards** across starter/common/uncommon/rare, every one upgradeable; **12 enemy kinds**
-  with their own intent patterns and named traits; **12 relics**; **6 events**; a **combo**
+- **34 cards** across starter/common/uncommon/rare, every one upgradeable; **12 enemy kinds**
+  with their own intent patterns and named traits; **13 relics**; **7 events**; a **combo**
   system (every 3rd card played in a turn draws a card); the Archivist **enrages** below half HP. Every run is **seeded** (`?seed=123` replays it).
 
 ## Round-2 revision
@@ -42,6 +42,18 @@ trait labels under every foe; labelled map rooms; +6 cards (Wildfire Atlas, Stor
 Glass Map, Ash Veil, Ember Rain, Second Wind), +2 foes (Lantern Moth, Hollow Librarian),
 +4 relics (Quill Case, Sunstone, Iron Spine, Gold Leaf), +2 events; combo system and boss
 enrage. Verified by automated autoplay across 30 seeds with zero errors.
+
+## Final revision
+
+Sunlit parchment atlas: the dark purple library is now a bright cream-and-gold page —
+filled arena (book shelves, candles, a giant open atlas and compass rose behind the fight,
+plank floor and warm rug), bigger hero/enemy sprites and cards with clear names, light
+build/objective panels, and a readable hook banner, all fitting one 1280×800 screen with
+nothing cropped. New named content: +3 cards (Sunlit Folio, Atlas Slam, Paper Crane),
++1 relic (Dawn Bookmark), +1 event (The Sunlit Conservatory). Friendlier balance
+(95 HP, +8 HP after each victory, Archivist at 110 HP) and relic starting Block now
+actually applies on turn 1. Verified by automated autoplay across 40 seeds: zero errors,
+27 wins, average floor reached 9.8.
 
 ## Structure
 
